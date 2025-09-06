@@ -346,7 +346,7 @@ package chatFilter
         %text = ChatFilter_FilterMessage(%text);
         if(%text $= "")
         {
-            return "")
+            return "";
         }
         return Parent::serverCmdMessageSent(%client,%text);
     }
